@@ -8,7 +8,7 @@ Stack choisie :
     - Angular / Deno / Deno
 
 
-LIP :
+LIP ( Learning In Progress ) :
 - FDP
 - dblink
 - Neon / Git on Postgres
