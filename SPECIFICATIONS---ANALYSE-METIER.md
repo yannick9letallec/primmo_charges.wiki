@@ -1,5 +1,10 @@
 Ce projet doit permettre à un utilisateur, propriétaire ou gestionnaire de colocation, de gérer au mieux ses charges au réel et de les facturer aux colocataires.
 
+Pour ce faire, on doit pouvoir avoir un visuel quand à la situation.
+Qui a payé quoi ? Quelles sont les périodes de charges couvertes par les colocataires ? Quelles est donc la situation actuelle. Au global, sur le bien ? Par colocataire ? 
+Ceci doit pouvoir permettre au gestionnaire de répondre à ces questions :
+    - est-il nécessaire de faire un appel de charge ?
+    - y a t-il un colocataire en retard sur les charges .. ou en delta trop important. Seuil d'alerte ?
 
 - PB
     - Différents types de charges suivant les projets ( mix eau / elec / gaz / internet / ménage / entretient espace verts / autre collectif / autre individuel )
