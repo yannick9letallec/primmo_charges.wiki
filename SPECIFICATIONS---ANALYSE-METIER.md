@@ -27,7 +27,15 @@ PRINCIPE GENERAL DE LA METHODE POUR LES REGULARISATIONS DE CHARGES ( APPEL ou CL
 - pour chaque facture
     - Pour chaque période couverte par une facture :
         - journalisation de la facture
-        - imputation au colocataire par division du montant journalier / nb_colocataire présents jour J  
+        - imputation au colocataire par division du montant journalier / nb_colocataire présents jour J 
+    - CAS FINAL
+        - date début période régularisation = date début bail si régularisation = {}, sinon date 
+
+Les périodes couvertes dans la table ligne régularisation dépendent : 
+    - des factures disponibles au moment de la régularisation
+Il peut donc, pour une régularisation en manquer ...
+Lors de la prochaîne régularisation, s'il manque un des types de charges obligatoires à une régularisation, alors on cherche la date d'arrêt de ce type de charge, dans la régul précédente ... ce jusqu'à la date de début du bail si aucune régul ne comporte la type de charge. Ce qui peut arriver pour l'eau, avec des périodes de 6 mois ... ).
+
 
 Une régularisation normale est réputée Cloturée ssi pour chaque facture obligatoire, l'union des périodes couvertes ds la table ligne_regul couvre la période de présence du locataire.
 Ceci est faux dans le cas d'une régularisation forcée/amiable qui enfreint cette règle initiale. 
