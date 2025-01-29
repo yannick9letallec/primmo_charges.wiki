@@ -6,3 +6,11 @@ Stack choisie :
         - Ce qui permet d'expérimenté côté FDW ( existe t-il pour Neon ? )
 - Version Intégrée au projet PRIMMO
     - Angular / Deno / Deno
+
+
+LIP :
+- FDP
+- dblink
+- Neon / Git on Postgres
+- Deno Deploy
+- Deno Fresh > Shake Mental Model
