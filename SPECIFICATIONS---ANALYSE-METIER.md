@@ -1,4 +1,20 @@
-Ce projet doit permettre à un utilisateur, propriétaire ou gestionnaire de colocation, de gérer au mieux ses charges au réel et de les facturer aux colocataires.
+Ce projet doit permettre à un utilisateur, mono ou multi-propriétaire/gestionnaire de colocation, de gérer au mieux ses charges au réel et de les facturer aux colocataires.
+
+USE CASES :
+- définir son rôle ( proprio / gestionnaire )
+- estimer le delta réel / percu 
+    - global
+    - par locataire
+- lancer une régularisation, la valider ou pas )
+- gérer les actifs ( append / edit ) :
+    - ajouter
+    - modifier
+    - archiver 
+- gérer les locataires ( append / edit ) :
+    - ajouter
+    - modifier
+    - archiver 
+- choisir un actif
 
 Pour ce faire, on doit pouvoir avoir un visuel quand à la situation.
 Qui a payé quoi ? Quelles sont les périodes de charges couvertes par les colocataires ? Quelles est donc la situation actuelle. Au global, sur le bien ? Par colocataire ? 
@@ -22,7 +38,7 @@ Ceci doit pouvoir permettre au gestionnaire de répondre à ces questions :
 
 PRINCIPE GENERAL DE LA METHODE POUR LES REGULARISATIONS DE CHARGES ( APPEL ou CLOTURE ) :
 - CAS INITIAL :
-    - aucune régularisation existante {}
+    - aucune régularisation existante : test sur {}
     - au bout de quelques mois, regul type appel de charge :
         - date initiale = date debut bail
         - date finale = date de création de la régularisation 
@@ -40,6 +56,34 @@ Les périodes couvertes dans la table ligne régularisation dépendent :
     - des factures disponibles au moment de la régularisation
 Il peut donc, pour une régularisation en manquer ...
 Lors de la prochaîne régularisation, s'il manque un des types de charges obligatoires à une régularisation, alors on cherche la date d'arrêt de ce type de charge, dans la régul précédente ... ce jusqu'à la date de début du bail si aucune régul ne comporte la type de charge. Ce qui peut arriver pour l'eau, avec des périodes de 6 mois ... ).
+
+
+REGULARISATION :
+Une régularisation se compose des factures requises disponibles sur une **période idéale** donnée.
+
+Principe général : 
+- On cherche les factures disponibles ( overlap ) sur la **période idéale**
+- Lors d'une régul., on vérifie la précédente, car certaines factures à échéances longues peuvent manquer ... 
+En vérité, la date de départ d'une régul pour un type de charge peut être antérieure à la date de la regul en cours.
+ 
+- CAS INITIAL :
+    - Bail en cours, régul standart : 
+        - Période idéale  : date début de bail .. date demande régularisation
+    - Bail cloturé, clôture de charge :
+        - Période idéale : date début de bail .. date fin de bail
+        - pb : 
+            - délai avant émission des factures couvrant la période.
+            - Concept de **régularisation forcée**, plusieurs natures possibles :
+                - Arbitraire Libre : Accord amiable avec le locataire ( service rendu, dégradation à imputer .... )
+                - Arbitraire Lissé : le période manquante de la période idéale est estimée sur une moyenne précédente ( possible si ) minima une année de facture
+
+- CAS INTERMEDIAIRES ( une régul à déjà été opérée pour ce locataire ) :
+    - 
+
+- CAS FINAL ( **Clotûre de charges** ) :
+    - Période idéale  : 
+        - de : date début de bail OU, pour chaque type facture  .. date d'arret de la dernière regul
+        - à : date fin de bail
 
 
 Une régularisation normale est réputée Cloturée ssi pour chaque facture obligatoire, l'union des périodes couvertes ds la table ligne_regul couvre la période de présence du locataire.
