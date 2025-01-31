@@ -6,9 +6,10 @@ PERSONAS :
 - colocataire
 
 USE CASES :
-- définir son rôle ( proprio / gestionnaire )
-- estimer le delta réel / percu 
+- définir son rôle ( proprio / gestionnaire / locataire )
+- estimer le delta chharges réelles / charges provisionnées 
     - global
+    - par bien
     - par locataire
 - lancer une régularisation, la valider ou pas )
 - gérer les actifs ( append / edit ) :
@@ -32,6 +33,11 @@ Qui a payé quoi ? Quelles sont les périodes de charges couvertes par les coloc
 Ceci doit pouvoir permettre au gestionnaire de répondre à ces questions :
     - est-il nécessaire de faire un appel de charge ?
     - y a t-il un colocataire en retard sur les charges .. ou en delta trop important. Seuil d'alerte ?
+
+CAS SPECIFIQUE :
+- arrêt de paiement du loyer et/ou des charges par le locataire 
+- ajouter une facture doit mettre à jour la **pertinence de régul**
+
 
 - PB
     - Différents types de charges suivant les projets ( mix eau / elec / gaz / internet / ménage / entretient espace verts / autre collectif / autre individuel )
