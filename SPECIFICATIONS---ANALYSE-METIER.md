@@ -99,6 +99,8 @@ En vérité, la date de départ d'une régul pour un type de charge peut être a
     - 
 
 - CAS FINAL ( **Clotûre de charges** ) :
+    - regul **Cloturable** ( si, pour tout type de facture, les périodes couvrent ( dab bail > fin bail OU date derniere regul > fin bail )   
+Cloturable ( regul normale, sinon, possibilité de regul forcee ) 
     - Période idéale  : 
         - de : date début de bail OU, pour chaque type facture  .. date d'arret de la dernière regul
         - à : date fin de bail
