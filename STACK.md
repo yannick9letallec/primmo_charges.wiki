@@ -9,9 +9,8 @@ Stack choisie :
 
 
 LIP ( Learning In Progress ) :
-- FDP
-- dblink
-- Neon / Git on Postgres
+- FDW / dblink
+- Neon / Git on Hosted Postgres
 - Deno Deploy
 - Deno Fresh > Shake Mental Model
 
@@ -20,3 +19,8 @@ Concepts Phares :
 - Date range ( period ) / opérateurs spécifiques PG + class index
 - Deno OAK
 - algorithmie sympa ( complexe ). Boucles imbriquée ... O() ?
+- *catégoriser les variables*
+
+POC 1 Errors :
+- décomposition par cas, à partir de test ( switch ) affecte un n° de cas. Idée à retenir, mais pas adapter dans le cas présent, trop de varible, donc combinatoire difficile ...
+- re( factorisation ) difficile, avec une boucle partagée 
