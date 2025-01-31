@@ -1,4 +1,9 @@
-Ce projet doit permettre à un utilisateur, mono ou multi-propriétaire/gestionnaire de colocation, de gérer au mieux ses charges au réel et de les facturer aux colocataires.
+Ce projet doit permettre à un utilisateur, mono ou multi **propriétaire**, **gestionnaire** de colocation, de gérer au mieux ses charges au réel et de les facturer aux **colocataires**.
+
+PERSONAS :
+- propriétaire
+- gestionnaire
+- colocataire
 
 USE CASES :
 - définir son rôle ( proprio / gestionnaire )
@@ -15,7 +20,13 @@ USE CASES :
     - modifier
     - archiver 
 - choisir un actif
-
+- Proposer un beau dataviz
+    - par bien, vue globale et des périodes de temps pour les locataires, les régularisations, les factures ( montant, date debut / date fin )
+    - par locataire ( date entrée, total des charges versées ce jour, bail en cours/finis ) 
+ - un tableau avec un recap des chiffres
+    - taux occupation
+    - chambres disponibles
+    - des moyennes ( charges, globales, par type ) 
 Pour ce faire, on doit pouvoir avoir un visuel quand à la situation.
 Qui a payé quoi ? Quelles sont les périodes de charges couvertes par les colocataires ? Quelles est donc la situation actuelle. Au global, sur le bien ? Par colocataire ? 
 Ceci doit pouvoir permettre au gestionnaire de répondre à ces questions :
@@ -60,6 +71,7 @@ Lors de la prochaîne régularisation, s'il manque un des types de charges oblig
 
 REGULARISATION :
 Une régularisation se compose des factures requises disponibles sur une **période idéale** donnée.
+Concept de **pertinence de régul**. Une régul est pertinente si, au moins, pour un type de charge, une facture dépasse la date d'arrêt de la dernière régul pour ce type de charge 
 
 Principe général : 
 - On cherche les factures disponibles ( overlap ) sur la **période idéale**
