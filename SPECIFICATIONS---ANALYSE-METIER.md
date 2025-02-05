@@ -48,7 +48,10 @@ CAS SPECIFIQUE :
 - Les colocataires :
     - ENTREE : à une date données
     - INTERMEDIAIRE : régularisation de charges
-    - SORTIE : à une date incertaine ( _ TODO : cas des faux départ _)
+    - SORTIE : à une date prévue initiale ( faux départ _ )
+        - à cette date prévue, soit :
+             - le départ est maintenue et le bail se termine, ce qui permet de se projeter sur la régularisation de clôture des charges.
+             - le départ est annulé, le bail continue, et une régularisation de charge est possible. 
         - au départ locataire, les factures ne couvrent pas intégralement la période locative ... soit :
             - clôture de charge arbitraire
             - attente des factures et clôture de charges au réel
