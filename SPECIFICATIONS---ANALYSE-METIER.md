@@ -1,4 +1,4 @@
-Ce projet doit permettre à un utilisateur, mono ou multi **propriétaire**, **gestionnaire** de colocation, de gérer au mieux ses charges au réel et de les facturer aux **colocataires**.
+Ce projet doit permettre à un utilisateur, **mono ou multi propriétaire**, **gestionnaire** de colocation, de gérer au mieux ses charges au réel et de les facturer aux **colocataires**.
 
 PERSONAS :
 - propriétaire
@@ -80,10 +80,24 @@ Lors de la prochaîne régularisation, s'il manque un des types de charges oblig
 
 REGULARISATION :
 Une régularisation se compose des factures requises disponibles sur une **période idéale** donnée.
-Concept de **pertinence de régul**. Une régul est pertinente si, au moins, pour un type de charge, une facture dépasse la date d'arrêt de la dernière régul pour ce type de charge 
+Concept de **pertinence de régul**. Une régul est pertinente si, au moins, pour un type de charge, une facture dépasse la date d'arrêt de la dernière régul pour ce type de charge.
+Elle peut etre cloturable ou non.
+Elle peut concerner des charges 'fractionnables' ou non ( individuelles ).
+
+Une régularisation peut etre considérée  naturelle si elle est 'pertinente', c'est le cas lorsque de nouvelles factures apparaissent. On peut estimer que chaque nouvelle facture ouvre la voie vers une nouvelle régularisation.
+Une régularisation peut aussi ** forcée ( arbitraire )**. Dans les cas intermédiaires comme de clôture. Dans les sous-cas suivants :
+- on cherche à couvrir la période aveugle :
+     - avec un montant arbitraire ( en accord avec le locataire )
+     - avec une moyenne calculée sur la base des charges existante
+- on renonce à la période aveugle
+
+
+! La **période aveugle**, si elle est ignorée, consiste, ni plus ni moins en un cadeau fait au locataire.
 
 Principe général : 
-- On cherche les factures disponibles ( overlap ) sur la **période idéale**
+- On cherche les factures disponibles ( overlap ) sur la **période maximale** :
+     - cas intermédiaire : la date du jour
+     - cas clôture : la date de fin du bail 
 - Lors d'une régul., on vérifie la précédente, car certaines factures à échéances longues peuvent manquer ... 
 En vérité, la date de départ d'une régul pour un type de charge peut être antérieure à la date de la regul en cours.
  
