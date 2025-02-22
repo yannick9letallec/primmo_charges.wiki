@@ -121,6 +121,7 @@ Cloturable ( regul normale, sinon, possibilité de regul forcee )
     - Période idéale  : 
         - de : date début de bail OU, pour chaque type facture  .. date d'arret de la dernière regul
         - à : date fin de bail
+PS : Il peut manquer un type de charge lors de la clôture de charge ( ultime régularisation )
 
 
 Une régularisation normale est réputée Cloturée ssi pour chaque facture obligatoire, l'union des périodes couvertes ds la table ligne_regul couvre la période de présence du locataire.
