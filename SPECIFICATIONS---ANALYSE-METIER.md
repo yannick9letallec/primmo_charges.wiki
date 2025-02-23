@@ -94,7 +94,7 @@ Une régularisation peut etre considérée  naturelle si elle est 'pertinente', 
 Une régularisation peut aussi ** forcée ( arbitraire )**. Dans les cas intermédiaires comme de clôture. Dans les sous-cas suivants :
 - on cherche à couvrir la période aveugle :
      - avec un montant arbitraire ( en accord avec le locataire )
-     - avec une moyenne calculée sur la base des charges existante
+     - avec une moyenne calculée sur la base des charges existante ( moyenne sur la période de bail du colocataire )
 - on renonce à la période aveugle
 
 
