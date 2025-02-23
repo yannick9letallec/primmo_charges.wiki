@@ -79,6 +79,12 @@ Lors de la prochaîne régularisation, s'il manque un des types de charges oblig
 
 
 REGULARISATION :
+La méthode de calcul peut varier. 
+- un prorata 'basique', on divise par le nombre de colocataire. Adapté dans des configurations avec de la  hauteur, ou la masse chauffée floute les deltas de surface ( les petites surfaces profitent du volume général ).
+- un prorata 'surfaciel', ou la surface sera proratisée entre ( A ) la surface commune et ( B ) la somme de surfaces privées. 
+    - A : on divise ce pro rata par le nombre de colocataires
+    - B : la part de facture à affecter à cette surface est proratisée selon la surface des chambres
+ 
 Une régularisation se compose des factures requises disponibles sur une **période idéale** donnée.
 Concept de **pertinence de régul**. Une régul est pertinente si, au moins, pour un type de charge, une facture dépasse la date d'arrêt de la dernière régul pour ce type de charge.
 Elle peut etre cloturable ou non.
